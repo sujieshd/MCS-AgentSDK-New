@@ -1,0 +1,3 @@
+msal
+microsoft-agents-activity
+microsoft-agents-copilotstudio-client
